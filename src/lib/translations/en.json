@@ -1,0 +1,142 @@
+{
+  "header": {
+    "logo": "Delicious Bites",
+    "nav": {
+      "home": "Home",
+      "menu": "Menu",
+      "about": "About",
+      "contact": "Contact"
+    }
+  },
+  "hero": {
+    "title": "Welcome to Delicious Bites",
+    "subtitle": "Experience culinary excellence in the heart of the city",
+    "description": "We serve the finest dishes made from fresh, locally-sourced ingredients. Our passionate chefs create memorable dining experiences for every guest.",
+    "cta": "View Our Menu"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "Carefully crafted dishes to delight your taste buds",
+    "categories": {
+      "appetizers": "Appetizers",
+      "mains": "Main Courses",
+      "desserts": "Desserts"
+    },
+    "items": {
+      "caesar_salad": {
+        "name": "Caesar Salad",
+        "description": "Fresh romaine lettuce with parmesan cheese and croutons",
+        "price": "$8.99"
+      },
+      "bruschetta": {
+        "name": "Bruschetta",
+        "description": "Toasted bread topped with tomatoes, garlic, and basil",
+        "price": "$7.99"
+      },
+      "soup_day": {
+        "name": "Soup of the Day",
+        "description": "Ask your server for today's fresh homemade soup",
+        "price": "$6.99"
+      },
+      "grilled_salmon": {
+        "name": "Grilled Salmon",
+        "description": "Fresh Atlantic salmon with lemon butter sauce and vegetables",
+        "price": "$24.99"
+      },
+      "beef_steak": {
+        "name": "Beef Steak",
+        "description": "Premium cut grilled to perfection with mashed potatoes",
+        "price": "$28.99"
+      },
+      "pasta_carbonara": {
+        "name": "Pasta Carbonara",
+        "description": "Creamy pasta with bacon, eggs, and parmesan cheese",
+        "price": "$16.99"
+      },
+      "vegetarian_pizza": {
+        "name": "Vegetarian Pizza",
+        "description": "Wood-fired pizza with fresh vegetables and mozzarella",
+        "price": "$14.99"
+      },
+      "chocolate_cake": {
+        "name": "Chocolate Cake",
+        "description": "Rich chocolate cake with vanilla ice cream",
+        "price": "$7.99"
+      },
+      "tiramisu": {
+        "name": "Tiramisu",
+        "description": "Classic Italian dessert with coffee and mascarpone",
+        "price": "$8.99"
+      },
+      "fruit_tart": {
+        "name": "Fruit Tart",
+        "description": "Fresh seasonal fruits on sweet pastry cream",
+        "price": "$6.99"
+      }
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "story": {
+      "title": "Our Story",
+      "paragraph1": "Founded in 2020, Delicious Bites has been serving the community with passion and dedication. Our mission is to provide exceptional dining experiences through innovative cuisine and warm hospitality.",
+      "paragraph2": "Every dish is prepared with care using the freshest ingredients from local farmers and suppliers. We believe in sustainability and supporting our local community."
+    },
+    "hours": {
+      "title": "Opening Hours",
+      "weekdays": "Monday - Friday:",
+      "weekdays_time": "11:00 AM - 10:00 PM",
+      "saturday": "Saturday:",
+      "saturday_time": "10:00 AM - 11:00 PM",
+      "sunday": "Sunday:",
+      "sunday_time": "10:00 AM - 9:00 PM"
+    },
+    "features": {
+      "title": "Features",
+      "wifi": "Free WiFi",
+      "outdoor": "Outdoor Seating",
+      "private": "Private Dining Room",
+      "takeaway": "Takeaway Available"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "address": {
+      "title": "Address",
+      "street": "123 Main Street",
+      "district": "Downtown District",
+      "city": "New York, NY 10001"
+    },
+    "phone": {
+      "title": "Phone",
+      "number": "(555) 123-4567",
+      "note": "Call us for reservations"
+    },
+    "email": {
+      "title": "Email",
+      "info": "info@deliciousbites.com",
+      "reservations": "reservations@deliciousbites.com"
+    },
+    "reservation": {
+      "title": "Make a Reservation",
+      "form": {
+        "name": "Your Name",
+        "email": "Your Email",
+        "phone": "Phone Number",
+        "date": "Date",
+        "time": "Time",
+        "guests": "Number of Guests",
+        "requests": "Special Requests",
+        "submit": "Submit Reservation"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Serving quality food with passion since 2020",
+    "quick_links": "Quick Links",
+    "follow": "Follow Us",
+    "social": "Facebook | Instagram | Twitter",
+    "copyright": "© 2024 Delicious Bites. All rights reserved."
+  }
+}
