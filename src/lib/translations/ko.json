@@ -39,9 +39,9 @@
         "price": "$6.99"
       },
       "grilled_salmon": {
-        "name": "구이 연어",
-        "description": "레몬 버터 소스와 채소를 곁들인 신선한 대서양 연어",
-        "price": "$24.99"
+        "name": "클래식 햄버거",
+        "description": "양상추, 토마토, 치즈와 특제 소스를 곁들인 육즙 가득한 비프 패티",
+        "price": "$15.99"
       },
       "beef_steak": {
         "name": "비프 스테이크",

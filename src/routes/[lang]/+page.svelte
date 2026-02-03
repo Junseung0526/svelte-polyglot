@@ -2,6 +2,10 @@
 	import type { PageData } from './$types';
 	import { SUPPORTED_LANGUAGES, languageNames } from '$lib/i18n';
 	import '$lib/styles/restaurant.css';
+	import steakImg from '$lib/assets/스테이크.png';
+	import pizzaImg from '$lib/assets/피자.png';
+	import burgerImg from '$lib/assets/햄버거.png';
+	import carbonaraImg from '$lib/assets/까르보나라.png';
 
 	let { data }: { data: PageData } = $props();
 	const { lang, t } = data;
@@ -29,20 +33,20 @@
 	// 메뉴 아이템 (번역 적용) - $derived로 반응형으로 만듦
 	const menuItems = $derived({
 		appetizers: [
-			{ key: 'caesar_salad', ...t.menu.items.caesar_salad },
-			{ key: 'bruschetta', ...t.menu.items.bruschetta },
-			{ key: 'soup_day', ...t.menu.items.soup_day }
+			{ key: 'caesar_salad', ...t.menu.items.caesar_salad, image: null },
+			{ key: 'bruschetta', ...t.menu.items.bruschetta, image: null },
+			{ key: 'soup_day', ...t.menu.items.soup_day, image: null }
 		],
 		mains: [
-			{ key: 'grilled_salmon', ...t.menu.items.grilled_salmon },
-			{ key: 'beef_steak', ...t.menu.items.beef_steak },
-			{ key: 'pasta_carbonara', ...t.menu.items.pasta_carbonara },
-			{ key: 'vegetarian_pizza', ...t.menu.items.vegetarian_pizza }
+			{ key: 'grilled_salmon', ...t.menu.items.grilled_salmon, image: burgerImg },
+			{ key: 'beef_steak', ...t.menu.items.beef_steak, image: steakImg },
+			{ key: 'pasta_carbonara', ...t.menu.items.pasta_carbonara, image: carbonaraImg },
+			{ key: 'vegetarian_pizza', ...t.menu.items.vegetarian_pizza, image: pizzaImg }
 		],
 		desserts: [
-			{ key: 'chocolate_cake', ...t.menu.items.chocolate_cake },
-			{ key: 'tiramisu', ...t.menu.items.tiramisu },
-			{ key: 'fruit_tart', ...t.menu.items.fruit_tart }
+			{ key: 'chocolate_cake', ...t.menu.items.chocolate_cake, image: null },
+			{ key: 'tiramisu', ...t.menu.items.tiramisu, image: null },
+			{ key: 'fruit_tart', ...t.menu.items.fruit_tart, image: null }
 		]
 	});
 </script>
@@ -119,14 +123,21 @@
 
 		<div class="menu-category">
 			<h3>{t.menu.categories.mains}</h3>
-			<div class="menu-items">
+			<div class="menu-items-grid">
 				{#each menuItems.mains as item}
-				<div class="menu-item">
-					<div class="item-header">
-						<h4>{item.name}</h4>
-						<span class="price">{item.price}</span>
+				<div class="menu-item-card">
+					{#if item.image}
+						<div class="item-image">
+							<img src={item.image} alt={item.name} />
+						</div>
+					{/if}
+					<div class="item-content">
+						<div class="item-header">
+							<h4>{item.name}</h4>
+							<span class="price">{item.price}</span>
+						</div>
+						<p class="item-description">{item.description}</p>
 					</div>
-					<p class="item-description">{item.description}</p>
 				</div>
 				{/each}
 			</div>

@@ -39,9 +39,9 @@
         "price": "$6.99"
       },
       "grilled_salmon": {
-        "name": "Grilled Salmon",
-        "description": "Fresh Atlantic salmon with lemon butter sauce and vegetables",
-        "price": "$24.99"
+        "name": "Classic Burger",
+        "description": "Juicy beef patty with lettuce, tomato, cheese and special sauce",
+        "price": "$15.99"
       },
       "beef_steak": {
         "name": "Beef Steak",
