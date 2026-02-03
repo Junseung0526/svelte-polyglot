@@ -1,0 +1,142 @@
+{
+  "header": {
+    "logo": "美味しい一口",
+    "nav": {
+      "home": "ホーム",
+      "menu": "メニュー",
+      "about": "紹介",
+      "contact": "お問い合わせ"
+    }
+  },
+  "hero": {
+    "title": "美味しい一口へようこそ",
+    "subtitle": "都心で楽しむ最高の料理体験",
+    "description": "地元産の新鮮な食材で作られた最高の料理を提供しています。情熱的なシェフが、すべてのお客様に忘れられない食事体験をお届けします。",
+    "cta": "メニューを見る"
+  },
+  "menu": {
+    "title": "メニュー",
+    "subtitle": "あなたの味覚を楽しませる丁寧に作られた料理",
+    "categories": {
+      "appetizers": "前菜",
+      "mains": "メインディッシュ",
+      "desserts": "デザート"
+    },
+    "items": {
+      "caesar_salad": {
+        "name": "シーザーサラダ",
+        "description": "パルメザンチーズとクルトンを添えた新鮮なロメインレタス",
+        "price": "$8.99"
+      },
+      "bruschetta": {
+        "name": "ブルスケッタ",
+        "description": "トマト、ニンニク、バジルをトッピングしたトーストパン",
+        "price": "$7.99"
+      },
+      "soup_day": {
+        "name": "本日のスープ",
+        "description": "本日の新鮮な自家製スープはスタッフにお尋ねください",
+        "price": "$6.99"
+      },
+      "grilled_salmon": {
+        "name": "クラシックバーガー",
+        "description": "レタス、トマト、チーズと特製ソースを添えたジューシーなビーフパティ",
+        "price": "$15.99"
+      },
+      "beef_steak": {
+        "name": "ビーフステーキ",
+        "description": "マッシュポテトと完璧に焼き上げたプレミアムカット",
+        "price": "$28.99"
+      },
+      "pasta_carbonara": {
+        "name": "パスタカルボナーラ",
+        "description": "ベーコン、卵、パルメザンチーズを使ったクリーミーなパスタ",
+        "price": "$16.99"
+      },
+      "vegetarian_pizza": {
+        "name": "ベジタリアンピザ",
+        "description": "新鮮な野菜とモッツァレラチーズを使った薪窯ピザ",
+        "price": "$14.99"
+      },
+      "chocolate_cake": {
+        "name": "チョコレートケーキ",
+        "description": "バニラアイスクリームを添えた濃厚なチョコレートケーキ",
+        "price": "$7.99"
+      },
+      "tiramisu": {
+        "name": "ティラミス",
+        "description": "コーヒーとマスカルポーネを使った伝統的なイタリアンデザート",
+        "price": "$8.99"
+      },
+      "fruit_tart": {
+        "name": "フルーツタルト",
+        "description": "甘いペストリークリームの上に旬のフルーツをのせたタルト",
+        "price": "$6.99"
+      }
+    }
+  },
+  "about": {
+    "title": "私たちについて",
+    "story": {
+      "title": "私たちの物語",
+      "paragraph1": "2020年に設立された美味しい一口は、情熱と献身をもって地域社会に奉仕してきました。私たちの使命は、革新的な料理と温かいおもてなしを通じて、特別な食事体験を提供することです。",
+      "paragraph2": "すべての料理は、地元の農家や供給業者からの最も新鮮な食材を使用して丁寧に調理されています。私たちは持続可能性を信じ、地域社会を支援しています。"
+    },
+    "hours": {
+      "title": "営業時間",
+      "weekdays": "月曜日 - 金曜日:",
+      "weekdays_time": "午前11時 - 午後10時",
+      "saturday": "土曜日:",
+      "saturday_time": "午前10時 - 午後11時",
+      "sunday": "日曜日:",
+      "sunday_time": "午前10時 - 午後9時"
+    },
+    "features": {
+      "title": "特徴",
+      "wifi": "無料WiFi",
+      "outdoor": "屋外席",
+      "private": "個室",
+      "takeaway": "テイクアウト可能"
+    }
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "お気軽にご連絡ください",
+    "address": {
+      "title": "住所",
+      "street": "メインストリート123番地",
+      "district": "ダウンタウン地区",
+      "city": "ニューヨーク, NY 10001"
+    },
+    "phone": {
+      "title": "電話",
+      "number": "(555) 123-4567",
+      "note": "ご予約はお電話で"
+    },
+    "email": {
+      "title": "メール",
+      "info": "info@deliciousbites.com",
+      "reservations": "reservations@deliciousbites.com"
+    },
+    "reservation": {
+      "title": "予約する",
+      "form": {
+        "name": "お名前",
+        "email": "メールアドレス",
+        "phone": "電話番号",
+        "date": "日付",
+        "time": "時間",
+        "guests": "人数",
+        "requests": "特別なご要望",
+        "submit": "予約を送信"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "2020年から情熱を持って最高の料理を提供しています",
+    "quick_links": "クイックリンク",
+    "follow": "フォロー",
+    "social": "Facebook | Instagram | Twitter",
+    "copyright": "© 2024 美味しい一口. All rights reserved."
+  }
+}
